@@ -1,0 +1,2 @@
+# inventory-lite
+inventory-lite
